@@ -1,0 +1,610 @@
+<!DOCTYPE html>
+<html lang="my">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ဝပ် ၃ကောင် | Official Hub</title>
+  <meta name="description" content="Official community hub, updates, and 24/7 customer support." />
+  <meta property="og:title" content="ဝပ် ၃ကောင် | Official Hub" />
+  <meta property="og:description" content="Stay connected with our official support and community channels." />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Myanmar:wght@400;600;700&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --border: #e2e8f0;
+      --accent-soft: #eff6ff;
+      --primary: #2563eb;
+      --radius: 18px;
+      --shadow: 0 12px 32px rgba(15, 23, 42, 0.07);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: "Plus Jakarta Sans", "Noto Sans Myanmar", sans-serif;
+      background: linear-gradient(180deg, #f1f5f9 0%, #f8fafc 45%, #ffffff 100%);
+      color: var(--text);
+      min-height: 100vh;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 480px;
+      margin: 0 auto;
+      padding: 28px 18px 40px;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 26px;
+      padding: 28px 22px;
+      box-shadow: var(--shadow);
+    }
+
+    .header {
+      text-align: center;
+      margin-bottom: 26px;
+    }
+
+    .logo-wrap {
+      width: 88px;
+      height: 88px;
+      margin: 0 auto 14px;
+      border-radius: 22px;
+      background: var(--accent-soft);
+      border: 1px solid #dbeafe;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      font-weight: 700;
+      font-size: 24px;
+      color: var(--primary);
+      box-shadow: 0 6px 18px rgba(37, 99, 235, 0.12);
+    }
+
+    .logo-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: none;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      font-size: 12px;
+      font-weight: 600;
+      color: #047857;
+      background: #ecfdf5;
+      border: 1px solid #a7f3d0;
+      padding: 5px 13px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+
+    .dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: #10b981;
+      animation: dotPulse 1.8s infinite ease-in-out;
+    }
+
+    @keyframes dotPulse {
+      0%, 100% {
+        transform: scale(1);
+        box-shadow: 0 0 0 0 rgba(16, 185, 129, 0.55);
+      }
+      50% {
+        transform: scale(1.15);
+        box-shadow: 0 0 0 6px rgba(16, 185, 129, 0);
+      }
+    }
+
+    h1 {
+      font-size: 22px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      margin-bottom: 8px;
+    }
+
+    .subtitle {
+      font-size: 14px;
+      color: var(--muted);
+    }
+
+    /* Animated Action Buttons */
+    .actions {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+      margin: 26px 0;
+    }
+
+    .social-btn {
+      position: relative;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      width: 100%;
+      padding: 15px 18px;
+      border-radius: var(--radius);
+      text-decoration: none;
+      color: #ffffff;
+      transition: transform 0.2s cubic-bezier(0.22, 1, 0.36, 1), filter 0.2s ease;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    .social-btn:hover {
+      transform: translateY(-2px) scale(1.015);
+      filter: brightness(1.05);
+    }
+
+    .social-btn:active {
+      transform: scale(0.97);
+    }
+
+    /* Glossy Shimmer Sweep */
+    .social-btn::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: -120%;
+      width: 65%;
+      height: 100%;
+      background: linear-gradient(
+        115deg,
+        rgba(255, 255, 255, 0) 0%,
+        rgba(255, 255, 255, 0.28) 50%,
+        rgba(255, 255, 255, 0) 100%
+      );
+      transform: skewX(-20deg);
+      animation: shimmerSweep 3.2s infinite ease-in-out;
+      pointer-events: none;
+    }
+
+    .btn-viber {
+      background: linear-gradient(135deg, #8b5cf6 0%, #7360f2 45%, #5b21b6 100%);
+      box-shadow: 0 10px 24px rgba(115, 96, 242, 0.36);
+      animation: viberGlow 2.8s infinite ease-in-out;
+    }
+
+    .btn-telegram {
+      background: linear-gradient(135deg, #38bdf8 0%, #2aabee 45%, #0284c7 100%);
+      box-shadow: 0 10px 24px rgba(42, 171, 238, 0.36);
+      animation: telegramGlow 2.8s infinite ease-in-out;
+      animation-delay: 1.4s;
+    }
+
+    .btn-telegram::before {
+      animation-delay: 1.6s;
+    }
+
+    @keyframes shimmerSweep {
+      0% { left: -120%; }
+      45%, 100% { left: 160%; }
+    }
+
+    @keyframes viberGlow {
+      0%, 100% {
+        box-shadow: 0 10px 22px rgba(115, 96, 242, 0.32), 0 0 0 0 rgba(115, 96, 242, 0.35);
+      }
+      50% {
+        box-shadow: 0 14px 28px rgba(115, 96, 242, 0.48), 0 0 0 7px rgba(115, 96, 242, 0);
+      }
+    }
+
+    @keyframes telegramGlow {
+      0%, 100% {
+        box-shadow: 0 10px 22px rgba(42, 171, 238, 0.32), 0 0 0 0 rgba(42, 171, 238, 0.35);
+      }
+      50% {
+        box-shadow: 0 14px 28px rgba(42, 171, 238, 0.48), 0 0 0 7px rgba(42, 171, 238, 0);
+      }
+    }
+
+    .btn-left {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .icon-box {
+      width: 44px;
+      height: 44px;
+      border-radius: 13px;
+      background: rgba(255, 255, 255, 0.2);
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      backdrop-filter: blur(6px);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      animation: iconFloat 2.4s infinite ease-in-out;
+    }
+
+    .btn-telegram .icon-box {
+      animation-delay: 0.6s;
+    }
+
+    @keyframes iconFloat {
+      0%, 100% { transform: translateY(0) rotate(0deg); }
+      50% { transform: translateY(-2.5px) rotate(-4deg); }
+    }
+
+    .icon-box svg {
+      width: 24px;
+      height: 24px;
+      fill: #ffffff;
+    }
+
+    .btn-text {
+      display: flex;
+      flex-direction: column;
+      text-align: left;
+    }
+
+    .btn-title {
+      font-size: 16px;
+      font-weight: 700;
+      line-height: 1.3;
+    }
+
+    .btn-sub {
+      font-size: 12px;
+      color: rgba(255, 255, 255, 0.88);
+      font-weight: 500;
+    }
+
+    .btn-arrow {
+      position: relative;
+      z-index: 1;
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.2);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 16px;
+      font-weight: 700;
+      flex-shrink: 0;
+      animation: arrowNudge 1.6s infinite ease-in-out;
+    }
+
+    @keyframes arrowNudge {
+      0%, 100% { transform: translateX(0); }
+      50% { transform: translateX(4px); }
+    }
+
+    .features {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+      margin-top: 22px;
+    }
+
+    .feature-item {
+      background: #f8fafc;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 12px 8px;
+      text-align: center;
+    }
+
+    .feature-title {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--text);
+      margin-bottom: 2px;
+    }
+
+    .feature-desc {
+      font-size: 11px;
+      color: var(--muted);
+    }
+
+    .about-box {
+      margin-top: 20px;
+      padding: 16px;
+      border-radius: 16px;
+      background: #f8fafc;
+      border: 1px solid var(--border);
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    .about-box strong {
+      display: block;
+      color: var(--text);
+      margin-bottom: 4px;
+      font-size: 14px;
+    }
+
+    footer {
+      margin-top: 24px;
+      text-align: center;
+      font-size: 12px;
+      color: #64748b;
+    }
+
+    .footer-links {
+      display: flex;
+      justify-content: center;
+      gap: 14px;
+      margin-bottom: 8px;
+      flex-wrap: wrap;
+    }
+
+    .footer-links button {
+      background: none;
+      border: none;
+      color: #475569;
+      font-family: inherit;
+      font-size: 12px;
+      cursor: pointer;
+      text-decoration: underline;
+    }
+
+    /* Modal */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 23, 42, 0.55);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 18px;
+      z-index: 50;
+    }
+
+    .modal-backdrop.open {
+      display: flex;
+    }
+
+    .modal {
+      background: #ffffff;
+      border-radius: 20px;
+      max-width: 440px;
+      width: 100%;
+      max-height: 80vh;
+      overflow-y: auto;
+      padding: 22px;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.2);
+    }
+
+    .modal-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 12px;
+    }
+
+    .modal-header h2 {
+      font-size: 17px;
+    }
+
+    .close-btn {
+      border: none;
+      background: #f1f5f9;
+      width: 30px;
+      height: 30px;
+      border-radius: 50%;
+      cursor: pointer;
+      font-size: 16px;
+    }
+
+    .modal-body {
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    .modal-body p {
+      margin-bottom: 10px;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation: none !important;
+        transition: none !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <section class="card">
+      <div class="header">
+        <div class="logo-wrap" id="logoWrap">
+          <span id="logoText">NH</span>
+          <img id="logoImg" alt="Brand Logo" />
+        </div>
+        <div class="badge"><span class="dot"></span> 24/7 Official Support Online</div>
+        <h1 id="brandTitle">ဝပ် ၃ကောင်</h1>
+        <p class="subtitle" id="brandSubtitle">
+          ၃ကောင်ဝပ် ယူဖို့ အောက်ပါ Viber သို့မဟုတ် Telegram မှ တိုက်ရိုက်ဆက်သွယ်နိုင်ပါသည်။
+        </p>
+      </div>
+
+      <div class="actions" id="actionList"></div>
+
+      <div class="features">
+        <div class="feature-item">
+          <div class="feature-title">24/7</div>
+          <div class="feature-desc">အချိန်မရွေးကူညီမှု</div>
+        </div>
+        <div class="feature-item">
+          <div class="feature-title">Fast</div>
+          <div class="feature-desc">မြန်ဆန်တိကျ</div>
+        </div>
+        <div class="feature-item">
+          <div class="feature-title">Official</div>
+          <div class="feature-desc">တရားဝင်လင့်ခ်</div>
+        </div>
+      </div>
+
+      <div class="about-box">
+        <strong>ကျွန်ုပ်တို့အကြောင်း</strong>
+        <p id="aboutText">
+          အသုံးပြုသူများအတွက် လုံခြုံစိတ်ချရပြီး မြန်ဆန်သော ဝန်ဆောင်မှုနှင့် တရားဝင်သတင်းအချက်အလက်များကို ပံ့ပိုးပေးနေပါသည်။
+        </p>
+      </div>
+    </section>
+
+    <footer>
+      <div class="footer-links">
+        <button type="button" onclick="openModal('privacy')">Privacy Policy</button>
+        <button type="button" onclick="openModal('terms')">Terms of Service</button>
+        <button type="button" onclick="openModal('contact')">Contact Us</button>
+      </div>
+      <div id="copyrightText">© 2026 shwe parkyal. All rights reserved.</div>
+    </footer>
+  </main>
+
+  <div class="modal-backdrop" id="modalBackdrop" onclick="closeModal(event)">
+    <div class="modal" role="dialog" aria-modal="true">
+      <div class="modal-header">
+        <h2 id="modalTitle">Info</h2>
+        <button type="button" class="close-btn" onclick="closeModal()">×</button>
+      </div>
+      <div class="modal-body" id="modalBody"></div>
+    </div>
+  </div>
+
+  <script>
+    const CONFIG = {
+      brandName: "ဝပ် ၃ကောင်",
+      copyrightName: "shwe parkyal",
+      logoInitials: "NH",
+      logoUrl: "./logo.jpg",
+      subtitle: "၃ကောင်ဝပ် ယူဖို့ အောက်ပါ Viber သို့မဟုတ် Telegram မှ တိုက်ရိုက်ဆက်သွယ်နိုင်ပါသည်။",
+      aboutText: "အသုံးပြုသူများအတွက် လုံခြုံစိတ်ချရပြီး မြန်ဆန်သော ဝန်ဆောင်မှုနှင့် တရားဝင်သတင်းအချက်အလက်များကို ပံ့ပိုးပေးနေပါသည်။",
+      supportEmail: "support@yourdomain.com",
+      links: [
+        {
+          type: "viber",
+          title: "Viber ဖြင့် ဆက်သွယ်ရန်",
+          sub: "တိုက်ရိုက်စကားပြောရန် • ချက်ချင်းပြန်ဖြေပေးသည်",
+          url: "viber://chat?number=%2B959685394537"
+        },
+        {
+          type: "telegram",
+          title: "Telegram ဖြင့် ဆက်သွယ်ရန်",
+          sub: "တရားဝင်ချန်နယ်နှင့် အကူအညီရယူရန်",
+          url: "tg://resolve?domain=kw99cs"
+        }
+      ]
+    };
+
+    const ICONS = {
+      viber: `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11.4 2C6.2 2 2.5 5.3 2.5 10.1c0 2.6 1.1 4.9 3 6.5v3.2c0 .4.5.7.8.4l2.9-2.1c.7.2 1.5.2 2.2.2 5.2 0 8.9-3.3 8.9-8.2C20.3 5.3 16.6 2 11.4 2zm4.8 11.2c-.3.8-1.4 1.5-2.1 1.6-.6.1-1.3.1-2.1-.2-1.8-.6-3.9-2.2-5-4.3-.4-.8-.7-1.6-.7-2.4 0-.8.5-1.6 1.2-1.9.3-.1.7-.1.9.2l1 1.4c.2.3.2.7 0 1l-.5.6c-.1.2-.2.4-.1.6.5 1 1.4 1.9 2.5 2.4.2.1.5 0 .6-.1l.6-.5c.3-.2.7-.2 1 0l1.4 1c.3.2.4.6.2 1.1z"/></svg>`,
+      telegram: `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.9 4.6c.3-1.2-.9-2.1-2-1.7L2.8 9.6c-1.2.5-1.1 2.2.1 2.6l4.4 1.4 1.7 5.2c.3 1 1.6 1.3 2.3.6l2.5-2.5 4.4 3.2c.9.7 2.2.2 2.5-.9l3.2-14.6zM9.2 13.3l8.6-5.4-6.9 6.7-.4 2.8-1.3-4.1z"/></svg>`
+    };
+
+    // Render Brand Info
+    document.title = CONFIG.brandName + " | Official Hub";
+    document.getElementById("brandTitle").textContent = CONFIG.brandName;
+    document.getElementById("brandSubtitle").textContent = CONFIG.subtitle;
+    document.getElementById("aboutText").textContent = CONFIG.aboutText;
+    document.getElementById("copyrightText").textContent = `© ${new Date().getFullYear()} ${CONFIG.copyrightName}. All rights reserved.`;
+
+    if (CONFIG.logoUrl) {
+      const img = document.getElementById("logoImg");
+      const logoText = document.getElementById("logoText");
+      img.onload = () => {
+        img.style.display = "block";
+        logoText.style.display = "none";
+      };
+      img.onerror = () => {
+        img.style.display = "none";
+        logoText.style.display = "block";
+        logoText.textContent = CONFIG.logoInitials;
+      };
+      img.src = CONFIG.logoUrl;
+    } else {
+      document.getElementById("logoText").textContent = CONFIG.logoInitials;
+    }
+
+    // Render Animated Buttons
+    const actionList = document.getElementById("actionList");
+    CONFIG.links.forEach((item) => {
+      const a = document.createElement("a");
+      a.href = item.url;
+      if (item.url.startsWith("http")) {
+        a.target = "_blank";
+        a.rel = "noopener noreferrer";
+      }
+      a.className = `social-btn btn-${item.type}`;
+      a.innerHTML = `
+        <div class="btn-left">
+          <div class="icon-box">${ICONS[item.type] || ""}</div>
+          <div class="btn-text">
+            <span class="btn-title">${item.title}</span>
+            <span class="btn-sub">${item.sub}</span>
+          </div>
+        </div>
+        <span class="btn-arrow">→</span>
+      `;
+      actionList.appendChild(a);
+    });
+
+    // Legal & Contact Modals
+    const MODALS = {
+      privacy: {
+        title: "Privacy Policy",
+        body: `
+          <p>We respect your privacy and do not collect sensitive personal data without your consent.</p>
+          <p>External links on this page direct you to our official communication channels. Standard web analytics may be used only to improve page loading performance.</p>
+        `
+      },
+      terms: {
+        title: "Terms of Service",
+        body: `
+          <p>By accessing this page, you agree to use the provided official links responsibly and in accordance with applicable local laws and platform guidelines.</p>
+          <p>All content and contact details are provided for general informational and customer support purposes.</p>
+        `
+      },
+      contact: {
+        title: "Contact Us",
+        body: `
+          <p>If you have any questions or inquiries regarding our services, please reach out via email:</p>
+          <p><strong>Email:</strong> ${CONFIG.supportEmail}</p>
+        `
+      }
+    };
+
+    function openModal(type) {
+      const data = MODALS[type];
+      if (!data) return;
+      document.getElementById("modalTitle").textContent = data.title;
+      document.getElementById("modalBody").innerHTML = data.body;
+      document.getElementById("modalBackdrop").classList.add("open");
+    }
+
+    function closeModal(event) {
+      if (!event || event.target.id === "modalBackdrop") {
+        document.getElementById("modalBackdrop").classList.remove("open");
+      }
+    }
+  </script>
+</body>
+</html>
